@@ -13,15 +13,15 @@ import org.springframework.web.bind.annotation.GetMapping;
  * @author yanier
  */
 @Controller
-public class HomeController {
+public class InicioController {
 
     @GetMapping("/")
-    public String home() {
-        return "home"; // busca home.html en templates
+    public String inicio() {
+        return "inicio"; // inicio.html - templates
     }
 
     @GetMapping("/pruebas")
     public String pruebas() {
-        return "index"; // busca index.html en templates
+        return "index"; // index.html - templates
     }
 }
